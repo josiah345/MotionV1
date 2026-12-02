@@ -1363,6 +1363,9 @@ PrefabInstance:
     - {fileID: -8700617353114198275, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 561664341}
     - targetCorrespondingSourceObject: {fileID: 1543646567026986294, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
       insertIndex: -1
       addedObject: {fileID: 104188359}
@@ -1427,6 +1430,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.02, y: 0.010816683, z: 0.008700639}
   m_Center: {x: -9.465476e-10, y: -0.0045916513, z: -0.0043503195}
+--- !u!4 &104188360 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5810248825044987422, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+  m_PrefabInstance: {fileID: 104188354}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &104188363 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2503511476885237768, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+  m_PrefabInstance: {fileID: 104188354}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &106225355
 GameObject:
   m_ObjectHideFlags: 0
@@ -6776,9 +6789,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pressureplate
   plateTop: {fileID: 531189846}
-  door: {fileID: 0}
+  door: {fileID: 561664341}
   pressDistance: 0.05
-  inactiveColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  inactiveColor: {r: 0.5137255, g: 0.43137258, b: 0.18431373, a: 1}
   activeColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &391593044
 GameObject:
@@ -8393,7 +8406,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 63317dda8a8eca14f9f44b0f1efe615a, type: 2}
+  - {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8520,6 +8533,32 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 573f5638907f0124f91ad6f3735a4996, type: 3}
   m_PrefabInstance: {fileID: 1992342157}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &561664340 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+  m_PrefabInstance: {fileID: 104188354}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &561664341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 561664340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dad8a5385e0180645b31914b427c2322, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlidingDoor
+  doorL: {fileID: 104188363}
+  doorR: {fileID: 104188360}
+  leftOpenZ: 2.5
+  rightOpenZ: -0.7
+  moveSpeed: 2
+  openTime: 10
+  onDoorClosed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &562518349
 GameObject:
   m_ObjectHideFlags: 0
@@ -10950,7 +10989,7 @@ MonoBehaviour:
   moveSpeed: 5
   clickSound: {fileID: 0}
   defaultMaterial: {fileID: 2100000, guid: dbdc43404266b524581cea3acdd61e8b, type: 2}
-  pressedMaterial: {fileID: 2100000, guid: 68e03b629eb41aa42af155695174d801, type: 2}
+  pressedMaterial: {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
   activatorTag: Open
 --- !u!1 &688007229
 GameObject:
@@ -22567,7 +22606,7 @@ MonoBehaviour:
   moveSpeed: 5
   clickSound: {fileID: 0}
   defaultMaterial: {fileID: 2100000, guid: 11ce5f15d5209b34388c295d7ce33ade, type: 2}
-  pressedMaterial: {fileID: 2100000, guid: 68e03b629eb41aa42af155695174d801, type: 2}
+  pressedMaterial: {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
   activatorTag: Open
 --- !u!1 &1427894048
 GameObject:
@@ -27470,7 +27509,7 @@ MonoBehaviour:
   pressDepth: 0.02
   moveSpeed: 10
   defaultMaterial: {fileID: 2100000, guid: 9a8cbc64c490fc8499adc483484b08a3, type: 2}
-  pressedMaterial: {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
+  pressedMaterial: {fileID: 2100000, guid: 6ebad9d8888cd824799be8969b0fccfc, type: 2}
   activatorTag: Open
   clickSound: {fileID: 0}
   onButtonPressed:
@@ -28064,6 +28103,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2031565942168493440, guid: b96fbe4601bbce6419f994592032121f, type: 3}
+      propertyPath: onPulled.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1234227787}
+    - target: {fileID: 2031565942168493440, guid: b96fbe4601bbce6419f994592032121f, type: 3}
+      propertyPath: onPulled.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenDoor
+      objectReference: {fileID: 0}
     - target: {fileID: 2410027695164741616, guid: b96fbe4601bbce6419f994592032121f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.24
@@ -28108,6 +28155,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_LeverBase (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3546883463694658719, guid: b96fbe4601bbce6419f994592032121f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: af3d55b5d584c384bb71587783241869, type: 2}
+    - target: {fileID: 7692257759109779894, guid: b96fbe4601bbce6419f994592032121f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 933dbf3e5fb08c44ba6866578277015e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30862,7 +30917,7 @@ MonoBehaviour:
   moveSpeed: 5
   clickSound: {fileID: 0}
   defaultMaterial: {fileID: 2100000, guid: 6cbee2e42346f14488fc41d8ca96a66e, type: 2}
-  pressedMaterial: {fileID: 2100000, guid: 68e03b629eb41aa42af155695174d801, type: 2}
+  pressedMaterial: {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
   activatorTag: Open
 --- !u!1 &1935820807
 GameObject:
@@ -34092,7 +34147,7 @@ MonoBehaviour:
   moveSpeed: 5
   clickSound: {fileID: 0}
   defaultMaterial: {fileID: 2100000, guid: 9a8cbc64c490fc8499adc483484b08a3, type: 2}
-  pressedMaterial: {fileID: 2100000, guid: 68e03b629eb41aa42af155695174d801, type: 2}
+  pressedMaterial: {fileID: 2100000, guid: e9213e35571b8b346ae284c8e8162202, type: 2}
   activatorTag: Open
 --- !u!1 &2132897391 stripped
 GameObject:
