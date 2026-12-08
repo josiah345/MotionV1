@@ -5327,6 +5327,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.02, y: 0.010816683, z: 0.0063503226}
   m_Center: {x: -9.465476e-10, y: -0.004591666, z: -0.0031751604}
+--- !u!4 &247009613 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5810248825044987422, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+  m_PrefabInstance: {fileID: 247009605}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &247009616 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2503511476885237768, guid: 815b8a2d3ea4726428ca777cb0df8f69, type: 3}
+  m_PrefabInstance: {fileID: 247009605}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &249435572
 GameObject:
   m_ObjectHideFlags: 0
@@ -27434,8 +27444,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dad8a5385e0180645b31914b427c2322, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlidingDoor
-  doorL: {fileID: 0}
-  doorR: {fileID: 0}
+  doorL: {fileID: 247009616}
+  doorR: {fileID: 247009613}
   leftOpenZ: 2.5
   rightOpenZ: -0.7
   moveSpeed: 2
