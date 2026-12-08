@@ -7,6 +7,7 @@ public class SlidingDoor : MonoBehaviour
     [SerializeField] private Transform doorL, doorR;
     [SerializeField] private float leftOpenZ = 2.5f, rightOpenZ = -0.7f;
     [SerializeField] private float moveSpeed = 2f, openTime = 10f;
+    [SerializeField] private AudioSource doorOpenSound;
     public UnityEvent onDoorClosed;
 
     private float leftClosedZ, rightClosedZ, closeTimer;
@@ -27,6 +28,7 @@ public class SlidingDoor : MonoBehaviour
     private IEnumerator DoorCycle()
     {
         isMoving = true;
+        if (doorOpenSound) doorOpenSound.Play();
         yield return Slide(leftOpenZ, rightOpenZ);
         isOpen = true;
         isMoving = false;
