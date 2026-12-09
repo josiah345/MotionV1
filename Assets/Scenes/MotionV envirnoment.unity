@@ -15420,7 +15420,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc612b902405213469502843e49f34da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  portName: COM6
+  portName: COM5
   baudRate: 115200
 --- !u!4 &865336897
 Transform:
