@@ -5,7 +5,11 @@ using System.Collections.Concurrent;
 
 public class MotionVSerialReceiver : MonoBehaviour
 {
-    public event System.Action<int> OnFootState; 
+    [Header("Serial Settings")]
+    public string portName = "COM5";   // change in Inspector, e.g. COM3
+    public int baudRate = 115200;
+
+    public event System.Action<int> OnFootState;
 
     SerialPort serial;
     Thread readThread;
@@ -14,7 +18,7 @@ public class MotionVSerialReceiver : MonoBehaviour
 
     void Start()
     {
-        serial = new SerialPort("COM5", 115200);
+        serial = new SerialPort(portName.Trim(), baudRate);
         serial.ReadTimeout = 100;
 
         try
@@ -26,11 +30,12 @@ public class MotionVSerialReceiver : MonoBehaviour
             readThread.IsBackground = true;
             readThread.Start();
 
-            Debug.Log("MOTIONV: ESP32 connected on COM5");
+            Debug.Log("MOTIONV: ESP32 connected on " + portName);
         }
         catch (System.Exception e)
         {
-            Debug.LogError("SERIAL ERROR: " + e.Message);
+            Debug.LogError("SERIAL ERROR on " + portName + ": " + e.Message);
+            Debug.Log("Available ports: " + string.Join(", ", SerialPort.GetPortNames()));
         }
     }
 
@@ -62,10 +67,10 @@ public class MotionVSerialReceiver : MonoBehaviour
     {
         running = false;
 
-        if (serial != null && serial.IsOpen)
-            serial.Close();
-
         if (readThread != null && readThread.IsAlive)
             readThread.Join(200);
+
+        if (serial != null && serial.IsOpen)
+            serial.Close();
     }
 }
