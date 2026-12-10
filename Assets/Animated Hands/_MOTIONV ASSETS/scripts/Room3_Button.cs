@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class Room3_Button : MonoBehaviour
@@ -50,11 +51,6 @@ public class Room3_Button : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag(activatorTag) || locked) return;
-
-        if (clickSound != null)
-        {
-            AudioSource.PlayClipAtPoint(clickSound, transform.position);
-        }
 
         sequenceManager.ButtonPressed(this);
     }
