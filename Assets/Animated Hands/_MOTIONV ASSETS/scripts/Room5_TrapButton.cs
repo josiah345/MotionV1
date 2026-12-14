@@ -8,7 +8,7 @@ public class Room5_TrapButton : MonoBehaviour
     public float pressDepth = 0.03f, moveSpeed = 15f, pressedTime = 0.5f;
     public Material defaultMaterial, pressedMaterial;
     public AudioClip trapSound;
-    public string activatorTag = "Open", respawnPointName = "Room5_Respawn";
+    public string activatorTag = "Open", respawnPointName = "Room5_Respawn", resetGroup = "Room5";
     public bool matchRotation = true;
     public float cooldown = 1f;
     public UnityEvent onTriggered;
@@ -57,6 +57,7 @@ public class Room5_TrapButton : MonoBehaviour
         if (trapSound) AudioSource.PlayClipAtPoint(trapSound, transform.position);
 
         Respawn();
+        ResetToStart.ResetGroup(resetGroup);
         onTriggered.Invoke();
     }
 

@@ -1132,6 +1132,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -2081,6 +2082,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -3671,6 +3673,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -7171,6 +7174,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -7832,6 +7836,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -9170,6 +9175,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -13454,6 +13460,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -14214,6 +14221,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -15386,6 +15394,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -17849,6 +17858,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -19012,6 +19022,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -22116,6 +22127,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -22309,6 +22321,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -24034,6 +24047,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -29921,6 +29935,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -31681,6 +31696,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -35245,6 +35261,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -35412,6 +35429,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -37424,6 +37442,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -37796,6 +37815,7 @@ MonoBehaviour:
   trapSound: {fileID: 8300000, guid: 357adffd08614dc4c949504542646be3, type: 3}
   activatorTag: Open
   respawnPointName: Room5_Respawn
+  resetGroup: Room5
   matchRotation: 1
   cooldown: 1
   onTriggered:
@@ -39468,6 +39488,7 @@ GameObject:
   - component: {fileID: 2088390329}
   - component: {fileID: 2088390328}
   - component: {fileID: 2088390327}
+  - component: {fileID: 2088390331}
   - component: {fileID: 2088390326}
   m_Layer: 0
   m_Name: Room 5 ball
@@ -39596,6 +39617,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1364206139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2088390331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2088390325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61a5003d1f23d674c8232fec69d003e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResetToStart
+  group: Room5
 --- !u!1 &2089114438
 GameObject:
   m_ObjectHideFlags: 0
